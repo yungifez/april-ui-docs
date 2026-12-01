@@ -7,6 +7,7 @@
                 class="mr-6 flex no-underline items-center gap-2 font-bold"><span class="flex size-7 items-center justify-center rounded-md bg-primary text-xs text-primary-foreground">A</span><span>April UI</span></a>
             <nav class="flex items-center gap-4 text-sm lg:gap-6">
                 <x-link href="{{'/docs/' . $docsVersion}}">Docs</x-link>
+                <a href="https://rust.aprilui.dev/" class="transition-colors hover:underline no-underline">Rust</a>
                 <x-link href="{{'/docs/' . $docsVersion.'/components/accordion'}}">Components</x-link>
                 <x-link href="/examples">Examples</x-link>
                 <x-link href="{{route('showcase.skuul')}}">Skuul</x-link>
@@ -28,6 +29,7 @@
                         class="mr-6 flex no-underline items-center gap-2 font-bold"><span class="flex size-7 items-center justify-center rounded-md bg-primary text-xs text-primary-foreground">A</span><span>April UI</span></a>
                     <x-link class="block my-2 hover:no-underline"
                         href="{{'/docs/' . $docsVersion}}">Docs</x-link>
+                    <a href="https://rust.aprilui.dev/" class="block transition-colors hover:underline hover:no-underline">Rust</a>
                     <x-link class="block hover:no-underline"
                         href="{{'/docs/' . $docsVersion.'/components/accordion'}}">Components</x-link>
                     <x-link class="block hover:no-underline" href="/examples">Examples</x-link>

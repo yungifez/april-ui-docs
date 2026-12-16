@@ -7,6 +7,7 @@
         <div class="flex flex-wrap gap-x-5 gap-y-2">
             <a href="{{url('docs/1.x')}}">Docs</a>
             <a href="https://rust.aprilui.dev/">Rust</a>
+            <a href="https://go.aprilui.dev/">Go</a>
             <a href="/examples">Examples</a>
             <a href="{{route('showcase.skuul')}}">Skuul</a>
             <a href="{{route('customize')}}">Customize</a>
